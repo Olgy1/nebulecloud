@@ -1,8 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { supabase } from "@/lib/supabase";
+import { createClient } from "@/utils/supabase/client";
 
+const supabase = createClient();
 const allMedia = []; // start empty (user will add real content later)
 
 export default function HomePage() {
